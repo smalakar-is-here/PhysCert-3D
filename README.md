@@ -53,6 +53,7 @@ All 36 tests pass on Python 3.12 without a GPU, in about one minute. The GPU pac
 Rules, scoring code and locked predictions were hashed during the project (`*.sha256`, `SHA256SUMS*`). What to know when checking them:
 
 - The files `test_locked.csv` (ABO-500), `LOCK.json`, `pred.npz` and `RESULT.json` (image2mass) and the XDen-1K result files match their recorded hashes.
+- `results/final_specific_inertia/SHA256SUMS.txt` covers the tables of the 539 reconstructions. It was made for this release on 2026-12-31, so it lets you check your copy but is not a record from before the analysis.
 - Some lists hold several hashes of one file, because each amendment was hashed again. The last entry is the current one.
 - `experiments/abo500_calibrated/prereg_sota.sha256` was written before Amendments 5 and 6. Five listed files were edited after that and were not hashed again: `AMENDMENT_4.md`, `dimmix.py`, `final_test.py`, `tune.py` and `xmodel.py`. The list therefore does not cover their final versions. The test predictions were hashed before the test weights were read, and that hash matches.
 - Paths in the lists are those of the original machines. Some listed files are not in this repository (see below).
