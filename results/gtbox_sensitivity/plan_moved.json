@@ -1,0 +1,42 @@
+{
+"a1": [
+"TrackB_tb_shell_01_ceramic_mug_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_06_steel_mixing_bowl_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_11_brass_goblet_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_01_steel_ruler_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_06_steel_crowbar_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_11_wood_paddle_NeuS-facto_30v_s2027"
+],
+"a2": [
+"TrackB_tb_shell_02_glass_tumbler_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_07_abs_pitcher_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_12_wood_salad_bowl_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_02_open_end_wrench_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_07_abs_spatula_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_12_silicone_scraper_NeuS-facto_30v_s2027"
+],
+"a6": [
+"TrackB_tb_shell_03_ceramic_bowl_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_08_ceramic_vase_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_13_abs_planter_pot_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_03_allen_hex_key_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_08_aluminum_tweezers_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_13_caliper_beam_NeuS-facto_30v_s2027"
+],
+"a7": [
+"TrackB_tb_shell_04_glass_bottle_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_09_glass_beaker_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_14_aluminum_canister_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_04_palette_knife_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_09_brass_tuning_fork_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_14_tent_peg_NeuS-facto_30v_s2027"
+],
+"a8": [
+"TrackB_tb_shell_05_aluminum_canteen_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_10_silicone_collapsible_cup_NeuS-facto_30v_s2027",
+"TrackB_tb_shell_15_steel_bucket_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_05_carpenter_square_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_10_cold_chisel_NeuS-facto_30v_s2027",
+"TrackB_tb_tool_15_brass_bevel_arm_NeuS-facto_30v_s2027"
+]
+}

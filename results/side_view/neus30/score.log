@@ -1,0 +1,135 @@
+Sat Dec 26 11:28:23 AM +06 2026
+{'C45': 45, 'L4': 45} {'COMPLETED': 90} {'Tesla T4': 64, 'NVIDIA H200-1-18C MIG 1g.18gb': 26}
+max |raw - stored| 3.4716365491238577e-06 watertight {'C45': 45, 'L4': 45}
+             n  both  both_raw    loss     vol       d     com
+arm                                                           
+C45         45    19         1  0.7578  2.4572  0.3503  4.7595
+L4          45    19         2  0.7136  1.3660  0.3514  5.0756
+silhouette  45    17         1  0.7552  2.3984  0.2877  4.9644
+true box    45    19        15  0.6736  1.1551  0.3276  5.4708
+                   n  both  both_raw    loss     vol       d      com
+arm        cat                                                       
+C45        multi  15     2         1  0.9416  1.2188  0.5539  14.4150
+           shell  15     3         0  0.9070  5.0432  0.6174   6.5407
+           tool   15    14         0  0.4248  1.7467  0.0628   0.8145
+L4         multi  15     1         1  0.9583  1.0930  0.5395  14.2833
+           shell  15     3         0  0.8986  4.9760  0.6394   6.9283
+           tool   15    15         1  0.2840  1.2318  0.0617   0.4156
+silhouette multi  15     1         1  0.9508  1.1427  0.5379  14.2960
+           shell  15     3         0  0.8902  5.1009  0.6474   6.7388
+           tool   15    13         0  0.4247  2.0949  0.0898   0.5819
+true box   multi  15     1         1  0.9541  1.1109  0.5580  14.3366
+           shell  15     3         0  0.9049  4.9869  0.6650   7.4645
+           tool   15    15        14  0.1618  1.0371  0.0215   0.4408
+{
+"PRIMARY_both_rigs": {
+"loss_mean": {
+"C45": 0.7609,
+"L4": 0.7212,
+"silhouette": 0.7603,
+"true box": 0.6807
+},
+"passes_of_90": {
+"C45": 36,
+"L4": 38,
+"silhouette": 34,
+"true box": 37
+},
+"loss_tests": {
+"L4<silhouette": {
+"n": 45,
+"better": 11,
+"worse": 8,
+"p": 0.11366496497799367
+},
+"L4<C45": {
+"n": 45,
+"better": 10,
+"worse": 10,
+"p": 0.19526643501675883
+},
+"L4<true box": {
+"n": 45,
+"better": 2,
+"worse": 17,
+"p": 0.9991520550483014
+}
+},
+"volume_tests": {
+"L4<silhouette": {
+"n": 45,
+"better": 35,
+"worse": 10,
+"p": 1.377325133944396e-07
+},
+"L4<C45": {
+"n": 45,
+"better": 37,
+"worse": 8,
+"p": 5.546439751924481e-09
+},
+"L4<true box": {
+"n": 45,
+"better": 10,
+"worse": 35,
+"p": 0.9999849008299293
+}
+}
+},
+"loss_tests": {
+"L4<silhouette": {
+"n": 45,
+"better": 13,
+"worse": 6,
+"p": 0.09209037482933091
+},
+"L4<C45": {
+"n": 45,
+"better": 12,
+"worse": 8,
+"p": 0.08359202034491037
+},
+"L4<true box": {
+"n": 45,
+"better": 2,
+"worse": 17,
+"p": 0.9988874099417945
+}
+},
+"volume_tests": {
+"L4<silhouette": {
+"n": 45,
+"better": 32,
+"worse": 13,
+"p": 6.265002420491328e-05
+},
+"L4<C45": {
+"n": 45,
+"better": 35,
+"worse": 10,
+"p": 5.9240519476588815e-06
+},
+"L4<true box": {
+"n": 45,
+"better": 13,
+"worse": 32,
+"p": 0.999909235224834
+}
+},
+"passes_changed_vs_silhouette": {
+"L4": {
+"gained": [
+"tb_tool_01_steel_ruler",
+"tb_tool_07_abs_spatula"
+],
+"lost": []
+},
+"C45": {
+"gained": [
+"tb_multi_10_induction_skillet",
+"tb_tool_01_steel_ruler"
+],
+"lost": []
+}
+}
+}

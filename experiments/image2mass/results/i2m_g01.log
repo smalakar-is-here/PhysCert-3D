@@ -1,0 +1,22 @@
+2500 products, runs ['p3_0', 'p3_1']
+median density of the box                      ALDE 1.010  APE 2.448  within a factor of 2: 0.439
+answer, run p3_0                               ALDE 0.667  APE 1.169  within a factor of 2: 0.674
+answer, run p3_1                               ALDE 0.693  APE 1.456  within a factor of 2: 0.670
+mean answer                                    ALDE 0.642  APE 1.151  within a factor of 2: 0.689
+DimMix (photo and size), out of fold           ALDE 0.437  APE 0.816  within a factor of 2: 0.810
+nested ours, best 1                            ALDE 0.429  APE 0.778  within a factor of 2: 0.814
+nested ours, best 3                            ALDE 0.430  APE 0.774  within a factor of 2: 0.814
+nested ours, best 5                            ALDE 0.434  APE 0.762  within a factor of 2: 0.814
+    picked 0 [('answer+DimMix', 0.427, 3), ('answer+DimMix+words', 0.429, 1), ('answer+DimMix+image', 0.434, 3), ('answer+DimMix+image+words', 0.435, 3), ('answer+image+words', 0.539, 0.3)]
+    picked 1 [('answer+DimMix', 0.436, 1), ('answer+DimMix+words', 0.437, 1), ('answer+DimMix+image+words', 0.442, 3), ('answer+DimMix+image', 0.442, 3), ('answer+image+words', 0.532, 0.3)]
+    picked 2 [('answer+DimMix', 0.425, 1), ('answer+DimMix+words', 0.425, 1), ('answer+DimMix+image', 0.429, 3), ('answer+DimMix+image+words', 0.429, 3), ('answer+image+words', 0.525, 0.3)]
+    picked 3 [('answer+DimMix', 0.425, 1), ('answer+DimMix+words', 0.427, 1), ('answer+DimMix+image', 0.43, 3), ('answer+DimMix+image+words', 0.43, 3), ('answer+image+words', 0.534, 0.3)]
+    picked 4 [('answer+DimMix', 0.439, 3), ('answer+DimMix+words', 0.442, 3), ('answer+DimMix+image', 0.443, 3), ('answer+DimMix+image+words', 0.446, 3), ('answer+image+words', 0.534, 0.3)]
+    answer                         ALDE 0.560
+    answer+words                   ALDE 0.554
+    answer+DimMix                  ALDE 0.429
+    answer+DimMix+words            ALDE 0.431
+    answer+DimMix+image            ALDE 0.435
+    answer+DimMix+image+words      ALDE 0.435
+    answer+image+words             ALDE 0.522
+G_END

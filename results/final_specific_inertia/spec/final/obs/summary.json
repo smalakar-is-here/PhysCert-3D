@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "execution_mode": "live_gpu",
+  "data_provenance": "live_gpu_sweep",
+  "p_a1_full_vs_iou": 1.2146863422895043e-09,
+  "p_h1_accepted_vs_rejected": 0.6986506746626686,
+  "heuristic_4gate_empirical_risk": 0.3917888307999147,
+  "heuristic_4gate_coverage": 0.5009276437847866,
+  "heuristic_4gate_auroc": 0.7520180665000962,
+  "full_auroc": 0.7510410660516369,
+  "iou_auroc": 0.6464539688641168,
+  "frozen_lambda_hat": 0.08325528143447315,
+  "frozen_empirical_risk": 0.14447587358767663
+ },
+ "n_accepted": 48,
+ "risk_all_meshes": 0.07232790463852681,
+ "mean_loss_accepted": 0.8121820958367906,
+ "accepted_pass": 18,
+ "mean_loss_all": 0.8908611870151281,
+ "accepted_by_method": {
+  "NeuS-facto": 27,
+  "VH-v4": 21
+ },
+ "accepted_by_category": {
+  "hollow_shell": 22,
+  "thin_elongated_tool": 17,
+  "multi_material_assembly": 9
+ },
+ "fold_seed_spread": {
+  "coverage": {
+   "min": 0.07977736549165121,
+   "median": 0.10667903525046382,
+   "max": 0.1280148423005566
+  },
+  "risk_all_meshes": {
+   "min": 0.06442532114186908,
+   "median": 0.0846826285873417,
+   "max": 0.10481182303508486
+  },
+  "mean_loss_accepted": {
+   "min": 0.772906576858155,
+   "median": 0.8060173766087897,
+   "max": 0.831731092697501
+  }
+ }
+}

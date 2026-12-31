@@ -1,0 +1,19 @@
+2500 products, runs ['p3_0']
+median density of the box                      ALDE 1.010  APE 2.448  within a factor of 2: 0.439
+answer, run p3_0                               ALDE 0.667  APE 1.169  within a factor of 2: 0.674
+mean answer                                    ALDE 0.667  APE 1.169  within a factor of 2: 0.674
+DimMix (photo and size), out of fold           ALDE 0.437  APE 0.816  within a factor of 2: 0.810
+nested ours, best 1                            ALDE 0.459  APE 0.791  within a factor of 2: 0.797
+nested ours, best 3                            ALDE 0.448  APE 0.785  within a factor of 2: 0.801
+nested ours, best 5                            ALDE 0.449  APE 0.775  within a factor of 2: 0.807
+    answer                         ALDE 0.583
+    answer+words                   ALDE 0.583
+    answer+DimMix                  ALDE 0.435
+    answer+DimMix+words            ALDE 0.441
+    answer+DimMix+image            ALDE 0.461
+    answer+DimMix+image+words      ALDE 0.455
+    answer+image+words             ALDE 0.544
+nested without answers, best 1                 ALDE 0.469  APE 0.817  within a factor of 2: 0.792
+    DimMix                         ALDE 0.442
+    DimMix+image                   ALDE 0.469
+EARLY_END

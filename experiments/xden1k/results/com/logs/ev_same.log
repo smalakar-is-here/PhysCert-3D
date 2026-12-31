@@ -1,0 +1,2 @@
+ans/ask_same n 248 incomplete 0 | uniform 2.904 trees 2.345 | corr_y regions 0.612 trees 0.664 | sign 0.786 0.772
+err of c*regions {0.1: np.float64(2.702), 0.2: np.float64(2.549), 0.3: np.float64(2.459), 0.5: np.float64(2.578), 0.7: np.float64(2.917), 1: np.float64(3.679)} | trees + c*regions {0: np.float64(2.331), 0.05: np.float64(2.291), 0.1: np.float64(2.276), 0.15: np.float64(2.281), 0.2: np.float64(2.305), 0.3: np.float64(2.411)}

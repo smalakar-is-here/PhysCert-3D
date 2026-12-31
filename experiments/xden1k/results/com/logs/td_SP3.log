@@ -1,0 +1,4 @@
+PRISM hybrid                                         com 2.236 inertia 0.0764 l1 0.2987 | off>5: 5.68 2-5: 3.06 <2: 1.04 | folds 2.227 2.417 2.065
+mix tree:s2,prism:tree,prism:neural                  com 2.227 inertia 0.0763 l1 0.2949 | off>5: 5.78 2-5: 3.07 <2: 1.00 | folds 2.260 2.394 2.028
+  centre 0.5 inertia 0.3                             com 2.195 inertia 0.0750 l1 0.3003 | off>5: 5.57 2-5: 3.01 <2: 1.02 | folds 2.217 2.368 2.000
+     against PRISM hybrid: com -0.0412 p=0.1147 inertia -0.00142 p=0.1008

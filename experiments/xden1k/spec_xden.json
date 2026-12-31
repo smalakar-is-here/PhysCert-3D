@@ -1,0 +1,4 @@
+{"E": {"mix": [["tree:e1", 1]], "com": ["ikrf/C_sum5.npz", 0.6], "inertia": ["ikrf/I_base5.npz", 0.5]},
+ "S": {"mix": [["tree:s2", 1], ["prism:tree", 1], ["prism:neural", 1]], "com": ["ikrf/C_mix.npz", 0.5], "inertia": ["ikrf/I_geomd28.npz", 0.3]},
+ "members_E": {"trees": [["tree:e1", 1]]},
+ "members_S": {"mixture": [["tree:s2", 1], ["prism:tree", 1], ["prism:neural", 1]], "trees": [["tree:s2", 1]], "PRISM_projected": {"mix": [["prism:tree", 1], ["prism:neural", 1]], "com": ["ikrf/C_mix.npz", 0.5], "inertia": ["ikrf/I_geomd28.npz", 0.3]}}}

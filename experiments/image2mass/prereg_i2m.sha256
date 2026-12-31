@@ -1,0 +1,24 @@
+160c9c511bb39c5323eda0d642c837869c3810c2a2cf9e455c5248542b407e1f *PROTOCOL_I2M.md   (2026-12-25 17:25)
+40eb66bb4b62a601848464899f5ad2539dac365e435b7698df7ab379ef72f5d1 *image2mass/PROTOCOL_I2M.md
+f6c73eda0b1de0678f1186bea2b2f39607f8e836a67837e0875c66c06668b0d2 *image2mass/PROTOCOL_I2M.md
+360f7824b2a0b01087e308164f95af608af246de3f115022f1bf98625462113b *image2mass/l1_i2m.py
+c7faf53c41b102a19739724d0519961996dad7d3663ad3e3ddee73f56ad2909d *image2mass/PROTOCOL_I2M.md   (clock time of Addition 2 corrected from 23:35 to 23:24, nothing else)
+62669f4784dbecb6df62c4c590aad54d6e70c0e121f935f712578771023e2a39 *image2mass/check_l1.py
+6af5c1c7955ac02830257aca09b7b9879557fbf2e2e47b17d8611f8b9e55e74b *image2mass/l1_i2m_random_inner.py
+26dbc69a4ee40a2a1e106984f7ff2524ee57e44f58fa7b0c61500353d78f7278 *image2mass/PROTOCOL_I2M.md   (2026-12-26 00:28)
+e4ac18f391f5b7a219d81c81eaa9cdec1a689b92c5e96b605dc5310338812a46 *image2mass/l1_i2m.py   (2026-12-26 00:28)
+bd2a2dc89b2c30596d6f764b7a9bb0b941e458a835841f2481354c587e7e7b50 *image2mass/rehearse_i2m.py   (2026-12-26 00:28)
+26222eab0e1f69a013e676464dd21944c7808bf66fb66fe98a90a38e40fb3f57 *image2mass/rehearse2_i2m.py   (2026-12-26 00:28)
+360f7824b2a0b01087e308164f95af608af246de3f115022f1bf98625462113b *image2mass/l1_i2m_serial_lock.py   (2026-12-26 00:28)
+1274e1d1d60f68ebcf7406d5903f32db3edfe0a8c39fec06266ecfecc61c1b65 *image2mass/PROTOCOL_I2M.md   (2026-12-26 00:47 by the uiu clock, first noted as 00:52)
+abd8061b6154acbf33d662fd036fbe6cc08e39ddd3bd1d6e36d7387db6e670dc *image2mass/reparse_i2m.py   (2026-12-26 00:47 by the uiu clock, first noted as 00:52)
+8aa4dfa33a701c65f2d362780d50cfa3eae904bc1bc4c0f5574098c57f930cd1 *image2mass/PROTOCOL_I2M.md   (2026-12-26 00:48, clock time of Addition 3 corrected, nothing else)
+60e0543b3994a2b7f3b7c612b9dc8c4bfa29342118a1160cb8536e165a2c022f *image2mass/PROTOCOL_I2M.md   (2026-12-26 01:06, before the lock)
+ab2313f10c80fd99634ac6f4ed84dee7a6d7c9874177ffc1510e001ec69227b6 *image2mass/spec_i2m.json   (2026-12-26 01:06, before the lock)
+e4ac18f391f5b7a219d81c81eaa9cdec1a689b92c5e96b605dc5310338812a46 *image2mass/l1_i2m.py   (2026-12-26 01:06, before the lock)
+a945cf9d8f0de5b506358294ad1a9c48f1ddab43280b16ae9d1a9fc55366d5fd *image2mass/locked/LOCK.json   (2026-12-26 01:19, before the weights were opened)
+18a4d48a3378de5e45837bca0fed365e6d2e636dbdd475e271cff55907fa1c73 *image2mass/locked/pred.npz   (2026-12-26 01:19, before the weights were opened)
+af98077299cda73ba9e5285025985583f6c99e0340d2e5614e95cad8930f3a6c *image2mass/locked/RESULT.json   (scored once, 2026-12-26 01:19)
+f76aa9b92a362d7c58a54a3781affc1621e370bd9f78d29d178a62bae4982756 *image2mass/locked/scores.npz   (scored once, 2026-12-26 01:19)
+e70754af3992b703e751f0c10b8d9d800411186ac881a218c45ec3771bc5c779 *image2mass/truth/truth.json
+20ef31b7744f2cb99000a0d214aa7a69f629ce476099af724f6f02601ac6c600 *image2mass/PROTOCOL_I2M.md   (2026-12-26 01:22, with the outcome)

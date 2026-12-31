@@ -1,0 +1,17 @@
+XDen folds 0-2 (choices were made here)      n  499  ours 0.349  PRISM 0.384  diff -0.0347 [-0.054,-0.015]  better 272  p 0.00056
+XDen folds 3-4 (never used for a choice)     n  336  ours 0.340  PRISM 0.385  diff -0.0455 [-0.072,-0.020]  better 180  p 0.00045
+allsides                                     n  181  ours 0.477  PRISM 0.498  diff -0.0212 [-0.062,+0.019]  better 97  p 0.31044
+ycb                                          n   48  ours 0.396  PRISM 0.497  diff -0.1009 [-0.193,-0.009]  better 28  p 0.03702
+both weighed sets, pooled (not planned)      n  229  ours 0.460  PRISM 0.498  diff -0.0379 [-0.076,-0.001]  better 125  p 0.04958
+xden: with against without answers           n  835  ours 0.345  no_vlm 0.363  diff -0.0173 [-0.030,-0.004]  better 444  p 0.00860
+xden: no answers against PRISM               n  835  no_vlm 0.363  PRISM 0.384  diff -0.0218 [-0.032,-0.011]  better 470  p 0.00008
+allsides: with against without answers       n  181  ours 0.477  no_vlm 0.472  diff +0.0052 [-0.034,+0.044]  better 85  p 0.79380
+allsides: no answers against PRISM           n  181  no_vlm 0.472  PRISM 0.498  diff -0.0264 [-0.051,-0.001]  better 100  p 0.03968
+ycb: with against without answers            n   48  ours 0.396  no_vlm 0.437  diff -0.0407 [-0.131,+0.048]  better 27  p 0.37984
+ycb: no answers against PRISM                n   48  no_vlm 0.437  PRISM 0.497  diff -0.0602 [-0.115,-0.006]  better 30  p 0.03689
+xden PRISM median signed log error 0.005 within factor 1.25/1.5/2: 37.4 61.3 84.0 within 10%: 16.3
+xden ours median signed log error 0.017 within factor 1.25/1.5/2: 43.6 67.3 87.9 within 10%: 20.6
+allsides PRISM median signed log error 0.012 within factor 1.25/1.5/2: 28.2 50.3 76.2 within 10%: 10.5
+allsides ours median signed log error -0.012 within factor 1.25/1.5/2: 30.9 49.2 75.7 within 10%: 13.8
+ycb PRISM median signed log error 0.009 within factor 1.25/1.5/2: 31.2 45.8 81.2 within 10%: 14.6
+ycb ours median signed log error -0.047 within factor 1.25/1.5/2: 31.2 64.6 83.3 within 10%: 22.9

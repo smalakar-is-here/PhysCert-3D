@@ -1,0 +1,207 @@
+{
+ "arms": {
+  "C45": {
+   "n": 45,
+   "both": 17,
+   "both_raw": 1,
+   "loss": 0.7639,
+   "vol": 2.4061,
+   "d": 0.3914,
+   "com": 4.67
+  },
+  "L4": {
+   "n": 45,
+   "both": 19,
+   "both_raw": 6,
+   "loss": 0.7288,
+   "vol": 1.2521,
+   "d": 0.3613,
+   "com": 5.1582
+  },
+  "silhouette": {
+   "n": 45,
+   "both": 17,
+   "both_raw": 1,
+   "loss": 0.7655,
+   "vol": 2.229,
+   "d": 0.407,
+   "com": 4.7139
+  },
+  "true box": {
+   "n": 45,
+   "both": 18,
+   "both_raw": 15,
+   "loss": 0.6878,
+   "vol": 1.1453,
+   "d": 0.4369,
+   "com": 5.1766
+  }
+ },
+ "loss_tests": {
+  "L4<silhouette": {
+   "n": 45,
+   "better": 13,
+   "worse": 6,
+   "p": 0.06824885528443639
+  },
+  "L4<C45": {
+   "n": 45,
+   "better": 9,
+   "worse": 10,
+   "p": 0.23442259821663924
+  },
+  "L4<true box": {
+   "n": 45,
+   "better": 4,
+   "worse": 15,
+   "p": 0.9955483074420594
+  }
+ },
+ "volume_tests": {
+  "L4<silhouette": {
+   "n": 45,
+   "better": 39,
+   "worse": 6,
+   "p": 1.5440576817127294e-08
+  },
+  "L4<C45": {
+   "n": 45,
+   "better": 40,
+   "worse": 5,
+   "p": 6.849376177342492e-09
+  },
+  "L4<true box": {
+   "n": 45,
+   "better": 13,
+   "worse": 32,
+   "p": 0.9991676442034532
+  }
+ },
+ "by_category": {
+  "C45|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.9578,
+   "vol": 1.1378,
+   "d": 0.5609,
+   "com": 14.4228
+  },
+  "C45|shell": {
+   "n": 15,
+   "both": 3,
+   "both_raw": 0,
+   "loss": 0.9087,
+   "vol": 4.8949,
+   "d": 0.6309,
+   "com": 6.8448
+  },
+  "C45|tool": {
+   "n": 15,
+   "both": 13,
+   "both_raw": 0,
+   "loss": 0.4253,
+   "vol": 1.7877,
+   "d": 0.0735,
+   "com": 0.4621
+  },
+  "L4|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.9593,
+   "vol": 1.0686,
+   "d": 0.5858,
+   "com": 14.3796
+  },
+  "L4|shell": {
+   "n": 15,
+   "both": 3,
+   "both_raw": 0,
+   "loss": 0.9182,
+   "vol": 5.0099,
+   "d": 0.6287,
+   "com": 7.1176
+  },
+  "L4|tool": {
+   "n": 15,
+   "both": 15,
+   "both_raw": 5,
+   "loss": 0.3089,
+   "vol": 1.1248,
+   "d": 0.0544,
+   "com": 0.4615
+  },
+  "silhouette|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.954,
+   "vol": 1.1811,
+   "d": 0.5232,
+   "com": 14.2864
+  },
+  "silhouette|shell": {
+   "n": 15,
+   "both": 2,
+   "both_raw": 0,
+   "loss": 0.9317,
+   "vol": 4.7631,
+   "d": 0.62,
+   "com": 6.6994
+  },
+  "silhouette|tool": {
+   "n": 15,
+   "both": 14,
+   "both_raw": 0,
+   "loss": 0.4106,
+   "vol": 2.0811,
+   "d": 0.0659,
+   "com": 0.6248
+  },
+  "true box|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.957,
+   "vol": 1.1045,
+   "d": 0.5569,
+   "com": 13.9682
+  },
+  "true box|shell": {
+   "n": 15,
+   "both": 2,
+   "both_raw": 0,
+   "loss": 0.9267,
+   "vol": 4.9578,
+   "d": 0.6454,
+   "com": 7.3724
+  },
+  "true box|tool": {
+   "n": 15,
+   "both": 15,
+   "both_raw": 14,
+   "loss": 0.1797,
+   "vol": 1.0487,
+   "d": 0.0339,
+   "com": 0.5797
+  }
+ },
+ "passes_changed_vs_silhouette": {
+  "L4": {
+   "gained": [
+    "tb_shell_06_steel_mixing_bowl",
+    "tb_tool_07_abs_spatula"
+   ],
+   "lost": []
+  },
+  "C45": {
+   "gained": [
+    "tb_shell_06_steel_mixing_bowl"
+   ],
+   "lost": [
+    "tb_tool_01_steel_ruler"
+   ]
+  }
+ }
+}

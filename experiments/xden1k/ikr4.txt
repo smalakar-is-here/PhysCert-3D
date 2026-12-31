@@ -1,0 +1,4 @@
+geom+d28=geom+d28@1*2048
+S only=geom+d28@1*2048,geom+cells+d28@1*2048,geom+d28@0.6*2048
+base5+S=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,geom+d28@1*2048,geom+cells+d28@1*2048
+base5+S+hid.d28=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,geom+d28@1*2048,hid+d28@1*2048,lift+d28@1*2048

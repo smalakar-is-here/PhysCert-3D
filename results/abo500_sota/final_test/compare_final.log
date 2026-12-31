@@ -1,0 +1,61 @@
+                                                                            ade    alde     ape    mnre
+net:dimmix                                                               4.0754  0.2875  1.2941  0.7841
+ablation:nosize                                                          4.0443  0.2893  1.3220  0.7835
+mean2:dimmix+t|only                                                      3.8590  0.2900  1.2462  0.7847
+net:plain                                                                4.2148  0.3030  1.4020  0.7749
+ablation:solid                                                           4.3592  0.3108  1.4302  0.7697
+ablation:nophoto                                                         4.1416  0.3127  1.3049  0.7688
+ablation:norender                                                        4.8819  0.3273  1.4259  0.7583
+t|only                                                                   3.9718  0.3283  1.2515  0.7639
+ridge|G+E+T                                                              4.6792  0.3333  1.4435  0.7537
+gp|G+T                                                                   4.4504  0.3336  1.2099  0.7548
+mean|gp|G;gb|G+E;rf|G+X;gb|G+E+X;gp|G+T;ridge|G+E+T;gp|G+X+T;gp|G+E+X+T  4.4939  0.3357  1.0488  0.7523
+gp|G+E+X+T                                                               4.6864  0.3374  1.2396  0.7502
+gp|G+E+T                                                                 4.7100  0.3386  1.3766  0.7515
+ridge|G+T                                                                4.7180  0.3404  1.3820  0.7498
+                      ade    alde     ape    mnre
+ablation:nosize    4.0443  0.2893  1.3220  0.7835
+ablation:solid     4.3592  0.3108  1.4302  0.7697
+ablation:nophoto   4.1416  0.3127  1.3049  0.7688
+ablation:norender  4.8819  0.3273  1.4259  0.7583
+{
+ "selected": "net:dimmix",
+ "best_cv_model": "t|only",
+ "flags": "XT",
+ "p_raw": {
+  "plain": 0.00432037475705859,
+  "solid": 0.0007532234614566297
+ },
+ "p_holm": {
+  "solid": 0.0015064469229132593,
+  "plain": 0.00432037475705859
+ },
+ "claim_dimmix_helps": true,
+ "alde_difference_95ci": {
+  "plain": [
+   -0.0155,
+   -0.028,
+   -0.0032
+  ],
+  "solid": [
+   -0.0233,
+   -0.0385,
+   -0.0084
+  ],
+  "norender": [
+   -0.0399,
+   -0.0582,
+   -0.022
+  ],
+  "nosize": [
+   -0.0019,
+   -0.0069,
+   0.0031
+  ],
+  "nophoto": [
+   -0.0253,
+   -0.0408,
+   -0.0107
+  ]
+ }
+}

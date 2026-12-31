@@ -1,0 +1,157 @@
+{
+ "n_objects": 45,
+ "n_meshes": 135,
+ "decisions": {
+  "RouteDecision.REJECT_REPAIR": 104,
+  "RouteDecision.MODE_A": 31
+ },
+ "decisions_by_category": [
+  {
+   "category": "hollow_shell",
+   "decision": "RouteDecision.MODE_A",
+   "0": 14
+  },
+  {
+   "category": "hollow_shell",
+   "decision": "RouteDecision.REJECT_REPAIR",
+   "0": 31
+  },
+  {
+   "category": "multi_material_assembly",
+   "decision": "RouteDecision.MODE_A",
+   "0": 8
+  },
+  {
+   "category": "multi_material_assembly",
+   "decision": "RouteDecision.REJECT_REPAIR",
+   "0": 37
+  },
+  {
+   "category": "thin_elongated_tool",
+   "decision": "RouteDecision.MODE_A",
+   "0": 9
+  },
+  {
+   "category": "thin_elongated_tool",
+   "decision": "RouteDecision.REJECT_REPAIR",
+   "0": 36
+  }
+ ],
+ "primary_H3": {
+  "com_pct_L: router < Always-Mode-A": {
+   "p_value": 1.0,
+   "n_pairs": 45,
+   "n_nonzero": 0,
+   "holm_p": 1.0
+  },
+  "com_pct_L: router < Always-Mode-B1": {
+   "p_value": 0.8324858523515104,
+   "n_pairs": 45,
+   "n_nonzero": 45,
+   "holm_p": 1.0
+  },
+  "torque_nm: router < Always-Mode-A": {
+   "p_value": 1.0,
+   "n_pairs": 45,
+   "n_nonzero": 0,
+   "holm_p": 1.0
+  },
+  "torque_nm: router < Always-Mode-B1": {
+   "p_value": 0.2438490009313341,
+   "n_pairs": 45,
+   "n_nonzero": 45,
+   "holm_p": 0.9753960037253364
+  }
+ },
+ "b1_vs_a_two_sided": {
+  "com_pct_L": 0.34071305469274193,
+  "torque_nm": 0.4876980018626682
+ },
+ "mean_all": {
+  "com_pct_L": {
+   "Always-Mode-A": 10.7576,
+   "Always-Mode-B1": 8.9417,
+   "CRC-PhysRoute": 10.7576,
+   "Oracle": 8.6331
+  },
+  "com_rg": {
+   "Always-Mode-A": 0.4038,
+   "Always-Mode-B1": 0.3299,
+   "CRC-PhysRoute": 0.4038,
+   "Oracle": 0.316
+  },
+  "tip_mm": {
+   "Always-Mode-A": -0.2434,
+   "Always-Mode-B1": -0.433,
+   "CRC-PhysRoute": -0.2434,
+   "Oracle": -0.458
+  },
+  "torque_nm": {
+   "Always-Mode-A": 0.0454,
+   "Always-Mode-B1": 0.0213,
+   "CRC-PhysRoute": 0.0454,
+   "Oracle": 0.0204
+  }
+ },
+ "mean_certified": {
+  "com_pct_L": {
+   "Always-Mode-A": 9.2776,
+   "Always-Mode-B1": 6.6584,
+   "CRC-PhysRoute": 9.2776,
+   "Oracle": 6.512
+  },
+  "torque_nm": {
+   "Always-Mode-A": 0.0304,
+   "Always-Mode-B1": 0.01,
+   "CRC-PhysRoute": 0.0304,
+   "Oracle": 0.0089
+  }
+ },
+ "by_category": {
+  "hollow_shell": {
+   "Always-Mode-A": 10.405,
+   "Always-Mode-B1": 10.333,
+   "CRC-PhysRoute": 10.405,
+   "Oracle": 10.082
+  },
+  "multi_material_assembly": {
+   "Always-Mode-A": 14.821,
+   "Always-Mode-B1": 9.448,
+   "CRC-PhysRoute": 14.821,
+   "Oracle": 8.808
+  },
+  "thin_elongated_tool": {
+   "Always-Mode-A": 7.047,
+   "Always-Mode-B1": 7.044,
+   "CRC-PhysRoute": 7.047,
+   "Oracle": 7.009
+  }
+ },
+ "by_paradigm": {
+  "2DGS-Closed": {
+   "Always-Mode-A": 17.149,
+   "Always-Mode-B1": 16.035,
+   "CRC-PhysRoute": 17.149,
+   "Oracle": 15.803
+  },
+  "NeuS-facto": {
+   "Always-Mode-A": 7.337,
+   "Always-Mode-B1": 5.131,
+   "CRC-PhysRoute": 7.337,
+   "Oracle": 4.794
+  },
+  "VH-v4": {
+   "Always-Mode-A": 7.787,
+   "Always-Mode-B1": 5.66,
+   "CRC-PhysRoute": 7.787,
+   "Oracle": 5.302
+  }
+ },
+ "b1_better_objects_by_category": {
+  "hollow_shell": "3/15",
+  "multi_material_assembly": "11/15",
+  "thin_elongated_tool": "8/15"
+ },
+ "median_u_geom": 0.28656428618766344,
+ "median_delta_b1": 0.002256925048568665
+}

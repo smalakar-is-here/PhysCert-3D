@@ -1,0 +1,260 @@
+{
+ "arms": {
+  "C45": {
+   "n": 45,
+   "both": 19,
+   "both_raw": 1,
+   "loss": 0.7578,
+   "vol": 2.4572,
+   "d": 0.3503,
+   "com": 4.7595
+  },
+  "L4": {
+   "n": 45,
+   "both": 19,
+   "both_raw": 2,
+   "loss": 0.7136,
+   "vol": 1.366,
+   "d": 0.3514,
+   "com": 5.0756
+  },
+  "silhouette": {
+   "n": 45,
+   "both": 17,
+   "both_raw": 1,
+   "loss": 0.7552,
+   "vol": 2.3984,
+   "d": 0.2877,
+   "com": 4.9644
+  },
+  "true box": {
+   "n": 45,
+   "both": 19,
+   "both_raw": 15,
+   "loss": 0.6736,
+   "vol": 1.1551,
+   "d": 0.3276,
+   "com": 5.4708
+  }
+ },
+ "loss_tests": {
+  "L4<silhouette": {
+   "n": 45,
+   "better": 13,
+   "worse": 6,
+   "p": 0.09209037482933091
+  },
+  "L4<C45": {
+   "n": 45,
+   "better": 12,
+   "worse": 8,
+   "p": 0.08359202034491037
+  },
+  "L4<true box": {
+   "n": 45,
+   "better": 2,
+   "worse": 17,
+   "p": 0.9988874099417945
+  }
+ },
+ "volume_tests": {
+  "L4<silhouette": {
+   "n": 45,
+   "better": 32,
+   "worse": 13,
+   "p": 6.265002420491328e-05
+  },
+  "L4<C45": {
+   "n": 45,
+   "better": 35,
+   "worse": 10,
+   "p": 5.9240519476588815e-06
+  },
+  "L4<true box": {
+   "n": 45,
+   "better": 13,
+   "worse": 32,
+   "p": 0.999909235224834
+  }
+ },
+ "by_category": {
+  "C45|multi": {
+   "n": 15,
+   "both": 2,
+   "both_raw": 1,
+   "loss": 0.9416,
+   "vol": 1.2188,
+   "d": 0.5539,
+   "com": 14.415
+  },
+  "C45|shell": {
+   "n": 15,
+   "both": 3,
+   "both_raw": 0,
+   "loss": 0.907,
+   "vol": 5.0432,
+   "d": 0.6174,
+   "com": 6.5407
+  },
+  "C45|tool": {
+   "n": 15,
+   "both": 14,
+   "both_raw": 0,
+   "loss": 0.4248,
+   "vol": 1.7467,
+   "d": 0.0628,
+   "com": 0.8145
+  },
+  "L4|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.9583,
+   "vol": 1.093,
+   "d": 0.5395,
+   "com": 14.2833
+  },
+  "L4|shell": {
+   "n": 15,
+   "both": 3,
+   "both_raw": 0,
+   "loss": 0.8986,
+   "vol": 4.976,
+   "d": 0.6394,
+   "com": 6.9283
+  },
+  "L4|tool": {
+   "n": 15,
+   "both": 15,
+   "both_raw": 1,
+   "loss": 0.284,
+   "vol": 1.2318,
+   "d": 0.0617,
+   "com": 0.4156
+  },
+  "silhouette|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.9508,
+   "vol": 1.1427,
+   "d": 0.5379,
+   "com": 14.296
+  },
+  "silhouette|shell": {
+   "n": 15,
+   "both": 3,
+   "both_raw": 0,
+   "loss": 0.8902,
+   "vol": 5.1009,
+   "d": 0.6474,
+   "com": 6.7388
+  },
+  "silhouette|tool": {
+   "n": 15,
+   "both": 13,
+   "both_raw": 0,
+   "loss": 0.4247,
+   "vol": 2.0949,
+   "d": 0.0898,
+   "com": 0.5819
+  },
+  "true box|multi": {
+   "n": 15,
+   "both": 1,
+   "both_raw": 1,
+   "loss": 0.9541,
+   "vol": 1.1109,
+   "d": 0.558,
+   "com": 14.3366
+  },
+  "true box|shell": {
+   "n": 15,
+   "both": 3,
+   "both_raw": 0,
+   "loss": 0.9049,
+   "vol": 4.9869,
+   "d": 0.665,
+   "com": 7.4645
+  },
+  "true box|tool": {
+   "n": 15,
+   "both": 15,
+   "both_raw": 14,
+   "loss": 0.1618,
+   "vol": 1.0371,
+   "d": 0.0215,
+   "com": 0.4408
+  }
+ },
+ "passes_changed_vs_silhouette": {
+  "L4": {
+   "gained": [
+    "tb_tool_01_steel_ruler",
+    "tb_tool_07_abs_spatula"
+   ],
+   "lost": []
+  },
+  "C45": {
+   "gained": [
+    "tb_multi_10_induction_skillet",
+    "tb_tool_01_steel_ruler"
+   ],
+   "lost": []
+  }
+ },
+ "PRIMARY_both_rigs": {
+  "loss_mean": {
+   "C45": 0.7609,
+   "L4": 0.7212,
+   "silhouette": 0.7603,
+   "true box": 0.6807
+  },
+  "passes_of_90": {
+   "C45": 36,
+   "L4": 38,
+   "silhouette": 34,
+   "true box": 37
+  },
+  "loss_tests": {
+   "L4<silhouette": {
+    "n": 45,
+    "better": 11,
+    "worse": 8,
+    "p": 0.11366496497799367
+   },
+   "L4<C45": {
+    "n": 45,
+    "better": 10,
+    "worse": 10,
+    "p": 0.19526643501675883
+   },
+   "L4<true box": {
+    "n": 45,
+    "better": 2,
+    "worse": 17,
+    "p": 0.9991520550483014
+   }
+  },
+  "volume_tests": {
+   "L4<silhouette": {
+    "n": 45,
+    "better": 35,
+    "worse": 10,
+    "p": 1.377325133944396e-07
+   },
+   "L4<C45": {
+    "n": 45,
+    "better": 37,
+    "worse": 8,
+    "p": 5.546439751924481e-09
+   },
+   "L4<true box": {
+    "n": 45,
+    "better": 10,
+    "worse": 35,
+    "p": 0.9999849008299293
+   }
+  }
+ }
+}

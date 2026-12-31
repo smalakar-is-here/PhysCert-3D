@@ -1,0 +1,29 @@
+[{"stream_name":"stderr","time":1.379176226,"data":"/kaggle/src/script.py:4: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.379226241,"data":"  if t: tarfile.open(t[0]).extractall(W); S = W\n"}
+,{"stream_name":"stdout","time":2.722071202,"data":"['remb.tar', 'rgeo.tar', 'dm.tgz', 'sota', 'code']\n"}
+,{"stream_name":"stderr","time":2.722588707,"data":"/kaggle/src/script.py:6: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":2.7226009920000003,"data":"  print(os.listdir(S)); tarfile.open(S + \"/dm.tgz\").extractall(W + \"/sota\"); shutil.move(W + \"/sota/abo500\", W + \"/abo500\"); tarfile.open(S + \"/remb.tar\").extractall(W + \"/sota\"); tarfile.open(S + \"/rgeo.tar\").extractall(W + \"/sota\")\n"}
+,{"stream_name":"stdout","time":9.599192028000001,"data":"remb_npz/a1.npz 634\n"}
+,{"stream_name":"stdout","time":9.922601076,"data":"remb_npz/a10.npz 608\n"}
+,{"stream_name":"stdout","time":10.219849739,"data":"remb_npz/a2.npz 609\n"}
+,{"stream_name":"stdout","time":10.531428711,"data":"remb_npz/a3.npz 609\n"}
+,{"stream_name":"stdout","time":10.831359966,"data":"remb_npz/a4.npz 609\n"}
+,{"stream_name":"stdout","time":11.161942978,"data":"remb_npz/a5.npz 608\n"}
+,{"stream_name":"stdout","time":11.453025944,"data":"remb_npz/a6.npz 608\n"}
+,{"stream_name":"stdout","time":11.747942223,"data":"remb_npz/a7.npz 608\n"}
+,{"stream_name":"stdout","time":12.037332863,"data":"remb_npz/a8.npz 608\n"}
+,{"stream_name":"stdout","time":12.332702992,"data":"remb_npz/a9.npz 608\n"}
+,{"stream_name":"stdout","time":12.659487218,"data":"REMB 6109 missing 0\n"}
+,{"stream_name":"stdout","time":17.450117649,"data":"products 31725 max similarity percentiles 10/50/90 [0.205, 0.469, 0.884] {0.95: {'all': 476, 'with_render': 473}, 0.9: {'all': 2542, 'with_render': 2425}, 0.85: {'all': 4429, 'with_render': 3898}, 0.8: {'all': 5816, 'with_render': 4749}, 0.7: {'all': 8392, 'with_render': 5582}} renders 6006\n"}
+,{"stream_name":"stdout","time":17.450158673,"data":"STRICT 0.8 kept 25909 of 31725 renders kept 1257\n"}
+,{"stream_name":"stdout","time":27.224250572,"data":"photos 25909 renders 1257 cpu 3 s\n"}
+,{"stream_name":"stdout","time":262.090045522,"data":"stage 1 237 s\n"}
+,{"stream_name":"stdout","time":566.584692246,"data":"dimmix 1 {'ade': 4.8973, 'alde': 0.3435, 'ape': 1.393, 'mnre': 0.7475} laws [0.12 0.2  0.68] 542 s\n"}
+,{"stream_name":"stdout","time":567.703125879,"data":"DMK_DONE\n"}
+,{"stream_name":"stderr","time":570.457245119,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":570.457283793,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":570.762907732,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":570.762936777,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":571.745721716,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":572.911469398,"data":"[NbConvertApp] Writing 283936 bytes to __results__.html\n"}
+]

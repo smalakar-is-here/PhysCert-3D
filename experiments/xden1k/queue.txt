@@ -1,0 +1,3 @@
+plain_a head=plain
+slot_a head=slot
+plain_novomp head=plain vomp=0

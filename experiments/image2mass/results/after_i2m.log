@@ -1,0 +1,14 @@
+person 1 ALDE 0.450
+person 2 ALDE 0.500
+person 3 ALDE 0.470
+person 4 ALDE 0.450
+mean of the logs of four people ALDE 0.330; mean of the pounds 0.354
+ours        multi ALDE 0.429 median signed +0.099 mean signed +0.198 ALDE without its median offset 0.418
+no_vlm      multi ALDE 0.486 median signed +0.087 mean signed +0.227 ALDE without its median offset 0.479
+dimmix      multi ALDE 0.473 median signed +0.109 mean signed +0.235 ALDE without its median offset 0.460
+answers     multi ALDE 0.358 median signed +0.056 mean signed +0.005 ALDE without its median offset 0.353
+image2mass  multi ALDE 0.442 median signed +0.208 mean signed +0.248 ALDE without its median offset 0.413
+UNPLANNED answers - image2mass -0.083, lower on 29 of 56, p 0.214
+UNPLANNED answers - ours -0.071, lower on 28 of 56, p 0.292
+UNPLANNED ours - no_vlm -0.057, lower on 37 of 56, p 0.000
+largest errors of ours (log): [(np.str_('green_lego_brick'), 1.75, 12), (np.str_('plate'), 1.67, 176), (np.str_('red_lego_brick'), 1.55, 12), (np.str_('wooden_spoon'), 1.22, 60), (np.str_('small_bowl'), 1.14, 151), (np.str_('twine'), 1.06, 85), (np.str_('baby_shoe'), 0.93, 73), (np.str_('wooden_train_track'), 0.75, 59), (np.str_('umbrella'), -0.67, 651), (np.str_('kitchen_knife'), 0.66, 104)]

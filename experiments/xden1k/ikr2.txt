@@ -1,0 +1,9 @@
+ask=af:0-3@1*1024
+ask0.5=af:0-3@0.5*1024
+asklin=af:0-3
+askhid=af:5-21@1*1024
+askgeom=geom+af:0-3@1*2048
+base5=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048
+base5+ask=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,af:0-3@0.5*1024
+base5+ask x3=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,af:0-3@0.5*1024^3
+base5+ask+lin+geom=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,af:0-3@0.5*1024,af:0-3,geom+af:0-3@1*2048,af:5-21@1*1024

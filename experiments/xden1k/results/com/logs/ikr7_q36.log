@@ -1,0 +1,13 @@
+trees mix 2.2843 uniform 2.7746 tree:e1 2.3046 tree:s2 2.3003 prism:tree 2.2766
+sum5                         l2 err 2.2628 corr_y 0.686 ridge [1, 1, 1] | with trees 2.2439 2.2339 2.2358 19s
+sum5                         l1 err 2.2477 corr_y 0.692 ridge [0.3, 0.3, 0.3] | with trees 2.2370 2.2226 2.2208 67s
+vl                           l2 err 2.4947 corr_y 0.583 ridge [3, 3, 3] | with trees 2.2699 2.3070 2.3631 131s
+vl                           l1 err 2.5249 corr_y 0.539 ridge [3, 1, 0.1] | with trees 2.2821 2.3276 2.3953 171s
+vl+geom                      l2 err 2.3173 corr_y 0.673 ridge [1, 1, 1] | with trees 2.2317 2.2303 2.2513 350s
+vl+geom                      l1 err 2.3270 corr_y 0.664 ridge [0.3, 0.3, 0.3] | with trees 2.2400 2.2419 2.2636 398s
+sum5+vl                      l2 err 2.2997 corr_y 0.680 ridge [1, 1, 1] | with trees 2.2459 2.2444 2.2574 595s
+sum5+vl                      l1 err 2.2761 corr_y 0.688 ridge [0.3, 0.3, 0.3] | with trees 2.2397 2.2333 2.2420 634s
+sum5+vl2                     l2 err 2.3276 corr_y 0.671 ridge [1, 0.3, 1] | with trees 2.2520 2.2568 2.2766 823s
+sum5+vl2                     l1 err 2.3053 corr_y 0.688 ridge [0.1, 0.1, 0.3] | with trees 2.2444 2.2429 2.2590 862s
+allS+vl                      l2 err 2.2983 corr_y 0.683 ridge [1, 1, 1] | with trees 2.2451 2.2434 2.2582 1168s
+allS+vl                      l1 err 2.2699 corr_y 0.691 ridge [0.3, 0.3, 0.3] | with trees 2.2385 2.2316 2.2407 1208s

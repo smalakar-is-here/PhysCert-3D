@@ -1,0 +1,8 @@
+objects 45 errors []
+CONTROL max |rerun-csv| com%L 7.2162276154585925e-12 n>0.05: 0
+box contains object: 45 median box volume ratio 1.5108326209600498
+ALL n=45 | gtbox: com mean 7.57 med 5.44 (n=45) vol med 1.09 wt 45 | silbox: com mean 7.75 med 5.71 (n=45) vol med 2.14 wt 45 | silbox128: com mean 7.69 med 5.71 (n=45) vol med 2.13 wt 45
+hollow_shell n=15 | gtbox: com mean 8.25 med 7.71 (n=15) vol med 6.24 wt 15 | silbox: com mean 7.45 med 7.12 (n=15) vol med 7.00 wt 15 | silbox128: com mean 7.45 med 7.15 (n=15) vol med 7.00 wt 15
+multi_material_assembly n=15 | gtbox: com mean 14.20 med 14.38 (n=15) vol med 1.09 wt 15 | silbox: com mean 14.08 med 15.35 (n=15) vol med 1.32 wt 15 | silbox128: com mean 13.96 med 15.01 (n=15) vol med 1.31 wt 15
+thin_elongated_tool n=15 | gtbox: com mean 0.26 med 0.21 (n=15) vol med 0.97 wt 15 | silbox: com mean 1.72 med 1.04 (n=15) vol med 1.71 wt 15 | silbox128: com mean 1.67 med 0.85 (n=15) vol med 1.67 wt 15
+EXIT 0

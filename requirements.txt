@@ -1,0 +1,25 @@
+# PhysCert-3D Phase 2 Requirements (Zero Custom CUDA Build Traps)
+# Core scientific, plotting & test stack (CPU + GPU)
+numpy>=1.26,<2.3
+scipy>=1.11
+pandas>=2.1
+scikit-learn>=1.3
+scikit-image>=0.22
+matplotlib>=3.8
+Pillow>=10.0,<11.3
+pytest>=8.0
+
+# 3D geometry & watertight closure (CPU-compatible prebuilt wheels)
+trimesh>=4.4
+pymeshlab>=2023.12
+
+# Optional GPU & 3D reconstruction stack (install on Kaggle T4/P100 or NVIDIA H200)
+# torch>=2.3,<2.6
+# gsplat>=1.3          # Prebuilt wheel supporting 2DGS surfel mode
+# nerfstudio>=1.1      # Pure-PyTorch neus-facto without tiny-cuda-nn build errors
+# open3d>=0.18         # Screened Poisson & 3D point-cloud / TSDF backend
+# segment-anything-2   # SAM2 for Mode B1 part masks
+# google-genai>=1.0    # Gemini Flash structured material density API (<$10 full sweep)
+# Optional source-repo installs for live feed-forward baselines (runner_neus_and_dust3r.py):
+# dust3r @ git+https://github.com/naver/dust3r.git
+# mast3r @ git+https://github.com/naver/mast3r.git

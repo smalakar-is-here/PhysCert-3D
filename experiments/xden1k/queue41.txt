@@ -1,0 +1,1 @@
+s2_slot head=slot bs=8 srf=1 d28=1 folds=0

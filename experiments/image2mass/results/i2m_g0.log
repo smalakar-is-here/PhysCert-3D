@@ -1,0 +1,28 @@
+2500 products, runs ['p3_0']
+median density of the box                      ALDE 1.010  APE 2.448  within a factor of 2: 0.439
+answer, run p3_0                               ALDE 0.667  APE 1.169  within a factor of 2: 0.674
+mean answer                                    ALDE 0.667  APE 1.169  within a factor of 2: 0.674
+DimMix (photo and size), out of fold           ALDE 0.437  APE 0.816  within a factor of 2: 0.810
+nested ours, best 1                            ALDE 0.434  APE 0.779  within a factor of 2: 0.812
+nested ours, best 3                            ALDE 0.433  APE 0.776  within a factor of 2: 0.811
+nested ours, best 5                            ALDE 0.440  APE 0.766  within a factor of 2: 0.810
+    picked 0 [('answer+DimMix', 0.429, 3), ('answer+DimMix+words', 0.431, 3), ('answer+DimMix+image', 0.436, 3), ('answer+DimMix+image+words', 0.438, 3), ('answer+image+words', 0.559, 0.3)]
+    picked 1 [('answer+DimMix', 0.439, 1), ('answer+DimMix+words', 0.44, 3), ('answer+DimMix+image', 0.444, 3), ('answer+DimMix+image+words', 0.444, 3), ('answer+image+words', 0.544, 0.3)]
+    picked 2 [('answer+DimMix+words', 0.426, 1), ('answer+DimMix', 0.427, 1), ('answer+DimMix+image+words', 0.43, 3), ('answer+DimMix+image', 0.431, 3), ('answer+image+words', 0.533, 0.3)]
+    picked 3 [('answer+DimMix', 0.427, 3), ('answer+DimMix+words', 0.43, 3), ('answer+DimMix+image', 0.432, 3), ('answer+DimMix+image+words', 0.433, 3), ('answer+image+words', 0.547, 0.3)]
+    picked 4 [('answer+DimMix', 0.44, 3), ('answer+DimMix+words', 0.444, 3), ('answer+DimMix+image', 0.446, 3), ('answer+DimMix+image+words', 0.448, 3), ('answer+image+words', 0.548, 0.3)]
+    answer                         ALDE 0.580
+    answer+words                   ALDE 0.579
+    answer+DimMix                  ALDE 0.432
+    answer+DimMix+words            ALDE 0.434
+    answer+DimMix+image            ALDE 0.438
+    answer+DimMix+image+words      ALDE 0.438
+    answer+image+words             ALDE 0.538
+nested without answers, best 1                 ALDE 0.440  APE 0.813  within a factor of 2: 0.811
+    picked 0 [('DimMix', 0.436, 1), ('DimMix+image', 0.445, 3)]
+    picked 1 [('DimMix', 0.45, 1), ('DimMix+image', 0.455, 3)]
+    picked 2 [('DimMix', 0.435, 1), ('DimMix+image', 0.44, 3)]
+    picked 3 [('DimMix', 0.434, 3), ('DimMix+image', 0.438, 3)]
+    picked 4 [('DimMix', 0.444, 0.1), ('DimMix+image', 0.451, 3)]
+    DimMix                         ALDE 0.440
+    DimMix+image                   ALDE 0.446

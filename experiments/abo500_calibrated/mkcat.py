@@ -1,0 +1,2 @@
+import pandas as pd; from pathlib import Path
+C = pd.read_pickle("catalog500.pkl"); P = set(Path("photo/paths.txt").read_text().split("\n")); a = len(C); C = C[C.path.isin(P)]; b = len(C); C = C[~C.size_near]; C["grp"] = [f"{x}|{y or z}" for x, y, z in zip(C.brand, C.mname, C.title)]; C = C.drop_duplicates(["path", "kg"]); C[["path", "kg", "s1", "s2", "s3", "grp"]].to_csv("cat_tune.csv", index=False); print("CAT", a, b, len(C), C.path.nunique(), "groups", C.grp.nunique())

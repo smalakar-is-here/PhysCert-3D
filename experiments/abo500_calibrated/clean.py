@@ -1,0 +1,7 @@
+"""clean.py: AMENDMENT_1 image check. Drops catalogue products whose size matches a benchmark product within 2% and whose photo looks alike (DINOv2 cosine >= .9
+with the benchmark product's photo or its rendered views). Writes catalog500_clean.pkl."""
+import json, zipfile; from pathlib import Path; import numpy as np, pandas as pd; nrm = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True)
+S = json.loads(zipfile.ZipFile("../abo500/abo_500.zip").read("abo_500/splits.json")); ids = S["train"] + S["val"] + S["test"]; P = {p: i for i, p in enumerate(Path("photo/paths.txt").read_text().split("\n"))}; D = nrm(np.load("photo/dino.npy").astype(np.float32)); C = pd.read_pickle("catalog500.pkl"); R = pd.read_pickle("catalog500_ref.pkl").dropna(subset=["s1"])
+C["i"] = C.path.map(P); C = C[C.i.notna()]; C["i"] = C.i.astype(int); C = C[~np.isnan(D[C.i, 0])]; V = nrm(nrm(np.stack([np.load(f"emb/dino/{s}.npy") for s in ids])).mean(1)); l = lambda d: np.log(np.maximum(d[["s1", "s2", "s3"]].values.astype(float), 1e-4)); c, r = l(C), l(R); rp = [P.get(p) for p in R.path]; drop = []
+for j, i in enumerate(C.i): n = np.nonzero(np.abs(r - c[j]).max(1) <= np.log(1.02))[0]; drop.append(len(n) > 0 and (any(rp[a] is not None and D[rp[a]] @ D[i] >= .9 for a in n) or float((V @ D[i]).max()) >= .9))
+C = C[~np.array(drop)]; C.to_pickle("catalog500_clean.pkl"); print("removed", int(sum(drop)), "kept", len(C), "with 3D model", int(C.mid.notna().sum()), "CLEAN_DONE")

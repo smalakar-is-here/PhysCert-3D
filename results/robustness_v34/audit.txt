@@ -1,0 +1,186 @@
+OK   n meshes | text 539 | data 539.0
+OK   watertight | text 450 | data 450.0
+OK   obs pass | text 99 | data 99.0
+OK   obs pass full | text 5 | data 5.0
+OK   obs accepted | text 48 | data 48.0
+OK   obs accepted pass | text 18 | data 18.0
+OK   obs loss col | text 0 | data 0.0
+OK   ref pass | text 109 | data 109.0
+OK   ref pass full | text 93 | data 93.0
+OK   ref accepted | text 123 | data 123.0
+OK   ref accepted pass | text 86 | data 86.0
+OK   ref loss col | text 0 | data 0.0
+OK   mixed pass | text 99 | data 99.0
+OK   mixed pass full | text 5 | data 5.0
+OK   mixed accepted | text 59 | data 59.0
+OK   mixed accepted pass | text 18 | data 18.0
+OK   mixed loss col | text 0 | data 0.0
+OK   obs all loss | text 0.891 | data 0.89086
+OK   ref all loss | text 0.840 | data 0.8403
+OK   obs acc loss | text 0.812 | data 0.81218
+OK   ref acc loss | text 0.407 | data 0.40693
+OK   mix acc loss | text 0.831 | data 0.83081
+OK   obs risk | text 0.072 | data 0.07233
+OK   cov obs | text 8.9 | data 8.90538
+OK   cov ref | text 22.8 | data 22.82004
+DIFF obs AUROC(composite_fail) | text 0.751 | data 0.74797
+     composite_fail==~pass: 0.9165120593692022 AUROC(~pass) 0.7569
+DIFF ref AUROC(composite_fail) | text 0.942 | data 0.9384
+     composite_fail==~pass: 0.9758812615955473 AUROC(~pass) 0.9429
+DIFF mix AUROC(composite_fail) | text 0.825 | data 0.81242
+     composite_fail==~pass: 0.9165120593692022 AUROC(~pass) 0.815
+OK   AUROC watertight | text 0.693 | data 0.69334
+OK   acc NeuS | text 27 | data 27.0
+OK   acc VH | text 21 | data 21.0
+OK   ref accepted tools | text 83 | data 83.0
+OK   ref accepted tools pass | text 83 | data 83.0
+OK   pass tool | text 79 | data 79.0
+OK   pass shell | text 11 | data 11.0
+OK   pass multi | text 9 | data 9.0
+OK   VH vol cad | text 1.12 | data 1.11538
+OK   VH vol img | text 2.40 | data 2.40382
+OK   NeuS vol cad | text 1.14 | data 1.14434
+OK   NeuS vol img | text 2.26 | data 2.26354
+OK   tools cad | text 0.98 | data 0.98025
+OK   tools img | text 1.76 | data 1.75725
+OK   shell img | text 7.16 | data 7.16132
+OK   shell cad | text 6.30 | data 6.3035
+OK   multi NeuS | text 1.18 | data 1.17516
+OK   multi NeuS com med | text 14.3 | data 14.31523
+OK   VH iou>=.9 | text 90 | data 90.0
+OK   NeuS iou>=.9 | text 170 | data 170.0
+OK   iou>=.9 pass | text 89 | data 89.0
+OK   iou>=.9 vol>2 | text 142 | data 142.0
+OK   Tab VH-v4 T vol | text 1.09 | data 1.08884
+OK   Tab VH-v4 T com | text 7.57 | data 7.56991
+OK   Tab VH-v4 T rg | text 29.2 | data 29.18109
+OK   Tab VH-v4 T dle | text 0.438 | data 0.43838
+OK   Tab VH-v4 T dle full | text 1.289 | data 1.28949
+OK   Tab VH-v4 T torque | text 0.041 | data 0.04082
+OK   Tab VH-v4 T pass | text 17 | data 17.0
+OK   Tab VH-v4 T loss | text 0.689 | data 0.68891
+OK   Tab VH-v4 O vol | text 2.14 | data 2.13635
+OK   Tab VH-v4 O com | text 7.75 | data 7.75096
+OK   Tab VH-v4 O rg | text 30.0 | data 29.97275
+OK   Tab VH-v4 O dle | text 0.460 | data 0.45971
+OK   Tab VH-v4 O dle full | text 1.653 | data 1.65253
+OK   Tab VH-v4 O torque | text 0.041 | data 0.04067
+OK   Tab VH-v4 O pass | text 14 | data 14.0
+OK   Tab VH-v4 O loss | text 0.823 | data 0.82311
+OK   Tab NeuS-facto T vol | text 1.14 | data 1.14342
+OK   Tab NeuS-facto T com | text 7.37 | data 7.36992
+OK   Tab NeuS-facto T rg | text 28.4 | data 28.43313
+OK   Tab NeuS-facto T dle | text 0.411 | data 0.41053
+OK   Tab NeuS-facto T dle full | text 1.219 | data 1.21854
+OK   Tab NeuS-facto T torque | text 0.044 | data 0.04386
+OK   Tab NeuS-facto T pass | text 57 | data 57.0
+OK   Tab NeuS-facto T loss | text 0.676 | data 0.67599
+OK   Tab NeuS-facto O vol | text 2.39 | data 2.39364
+OK   Tab NeuS-facto O com | text 7.37 | data 7.37316
+OK   Tab NeuS-facto O rg | text 28.5 | data 28.45672
+OK   Tab NeuS-facto O dle | text 0.422 | data 0.42218
+OK   Tab NeuS-facto O dle full | text 1.634 | data 1.63404
+OK   Tab NeuS-facto O torque | text 0.042 | data 0.04243
+OK   Tab NeuS-facto O pass | text 54 | data 54.0
+OK   Tab NeuS-facto O loss | text 0.758 | data 0.75769
+OK   Tab 2DGS-Closed T vol | text 3.73 | data 3.72849
+OK   Tab 2DGS-Closed T com | text 16.40 | data 16.39733
+OK   Tab 2DGS-Closed T rg | text 59.8 | data 59.76778
+OK   Tab 2DGS-Closed T dle | text 1.647 | data 1.64742
+OK   Tab 2DGS-Closed T dle full | text 3.424 | data 3.4243
+OK   Tab 2DGS-Closed T torque | text 0.048 | data 0.04754
+OK   Tab 2DGS-Closed T pass | text 0 | data 0.0
+OK   Tab 2DGS-Closed T loss | text 1.000 | data 1.0
+OK   Tab 2DGS-Closed O vol | text 3.11 | data 3.10867
+OK   Tab 2DGS-Closed O com | text 17.05 | data 17.05478
+OK   Tab 2DGS-Closed O rg | text 62.2 | data 62.18224
+OK   Tab 2DGS-Closed O dle | text 1.748 | data 1.74838
+OK   Tab 2DGS-Closed O dle full | text 3.166 | data 3.16628
+OK   Tab 2DGS-Closed O torque | text 0.050 | data 0.05042
+OK   Tab 2DGS-Closed O pass | text 0 | data 0.0
+OK   Tab 2DGS-Closed O loss | text 1.000 | data 1.0
+     n accepted 30v ref 82
+OK   Tab acc ref vol | text 1.02 | data 1.01588
+DIFF Tab acc ref com | text 6.15 | data 6.09516
+DIFF Tab acc ref rg | text 25.3 | data 25.22709
+DIFF Tab acc ref dle | text 0.324 | data 0.31574
+DIFF Tab acc ref dle full | text 0.370 | data 0.36374
+OK   Tab acc ref torque | text 0.073 | data 0.07328
+OK   Tab acc ref pass | text 57 | data 57.0
+OK   Tab acc ref loss | text 0.415 | data 0.41471
+     n accepted 30v img 23
+OK   Tab acc img vol | text 3.79 | data 3.79213
+DIFF Tab acc img com | text 8.91 | data 8.8411
+DIFF Tab acc img rg | text 36.4 | data 33.28788
+DIFF Tab acc img dle | text 0.591 | data 0.49489
+DIFF Tab acc img dle full | text 1.954 | data 2.26189
+DIFF Tab acc img torque | text 0.124 | data 0.06566
+OK   Tab acc img pass | text 7 | data 7.0
+OK   Tab acc img loss | text 0.872 | data 0.87207
+OK   VH-v4 chamfer | text 1.96 | data 1.95677
+OK   VH-v4 tipping | text 3.34 | data 3.33818
+OK   VH-v4 fsvr | text 6.8 | data 6.76489
+OK   NeuS-facto chamfer | text 2.10 | data 2.10367
+OK   NeuS-facto tipping | text 3.31 | data 3.31394
+OK   NeuS-facto fsvr | text 15.8 | data 15.79168
+OK   2DGS-Closed chamfer | text 17.47 | data 17.47408
+OK   2DGS-Closed tipping | text 4.75 | data 4.75268
+OK   2DGS-Closed fsvr | text 53.3 | data 53.27366
+OK   MASt3R chamfer | text 126.98 | data 126.98448
+OK   MASt3R fsvr | text 66.3 | data 66.32146
+OK   A3 2DGS-Closed 12 | text 19.92 | data 19.91526
+OK   A3 2DGS-Closed 30 | text 17.05 | data 17.05478
+OK   A3 NeuS-facto 12 | text 7.45 | data 7.45356
+OK   A3 NeuS-facto 30 | text 7.37 | data 7.37316
+OK   A3 VH-v4 12 | text 7.69 | data 7.69379
+OK   A3 VH-v4 30 | text 7.75 | data 7.75096
+OK   obs fold min | text 0.773 | data 0.77291
+OK   obs fold max | text 0.832 | data 0.83173
+OK   ref fold min | text 0.311 | data 0.3107
+OK   ref fold max | text 0.478 | data 0.47796
+OK   side silhouette vol | text 2.40 | data 2.40382
+OK   side silhouette dle | text 0.45 | data 0.45217
+OK   side silhouette com | text 5.8 | data 5.79111
+OK   side silhouette unit | text 28 | data 28.0
+OK   side silhouette full | text 1 | data 1.0
+OK   side C45 vol | text 2.40 | data 2.40132
+OK   side C45 dle | text 0.45 | data 0.45418
+OK   side C45 com | text 5.8 | data 5.8129
+OK   side C45 unit | text 28 | data 28.0
+OK   side C45 full | text 1 | data 1.0
+OK   side table vol | text 1.67 | data 1.66608
+OK   side table dle | text 0.49 | data 0.48966
+OK   side table com | text 6.2 | data 6.21655
+OK   side table unit | text 29 | data 29.0
+OK   side table full | text 10 | data 10.0
+OK   side E10 vol | text 1.68 | data 1.67628
+OK   side E10 dle | text 0.47 | data 0.4655
+OK   side E10 com | text 5.3 | data 5.27039
+OK   side E10 unit | text 30 | data 30.0
+OK   side E10 full | text 7 | data 7.0
+OK   side L1 vol | text 1.17 | data 1.16926
+OK   side L1 dle | text 0.46 | data 0.46135
+OK   side L1 com | text 5.6 | data 5.64703
+OK   side L1 unit | text 34 | data 34.0
+OK   side L1 full | text 30 | data 30.0
+OK   side L4 vol | text 1.07 | data 1.06896
+OK   side L4 dle | text 0.48 | data 0.48093
+OK   side L4 com | text 5.5 | data 5.47965
+OK   side L4 unit | text 34 | data 34.0
+OK   side L4 full | text 27 | data 27.0
+OK   side true box vol | text 1.12 | data 1.11538
+OK   side true box dle | text 0.51 | data 0.51344
+OK   side true box com | text 5.5 | data 5.45404
+OK   side true box unit | text 34 | data 34.0
+OK   side true box full | text 32 | data 32.0
+OK   L4 shell vol | text 6.65 | data 6.64754
+OK   L4 multi com | text 15.2 | data 15.16196
+OK   L4 tools pass | text 30 | data 30.0
+                        config  empirical_selective_risk  coverage   auroc    aurc  oracle_aurc
+0         A1_0_Heuristic_4Gate                    0.3918    0.5009  0.7520  0.6700       0.5253
+1                A1_1_IoU_only                    0.0818    0.0891  0.6465  0.8746       0.6708
+2            A1_2_Visual_4Gate                    0.0806    0.0872  0.7104  0.8647       0.6708
+3  A1_3_Visual_4Gate_plus_FSVR                    0.0787    0.0891  0.7036  0.8604       0.6708
+4      A1_4_Full_CRC_PhysRoute                    0.0723    0.0891  0.7510  0.6792       0.5253
+A5 {'n_objects': 45, 'n_meshes': 135, 'decisions': {'RouteDecision.REJECT_REPAIR': 104, 'RouteDecision.MODE_A': 31}, 'decisions_by_category': [{'category': 'hollow_shell', 'decision': 'RouteDecision.MODE_A', '0': 14}, {'category': 'hollow_shell', 'decision': 'RouteDecision.REJECT_REPAIR', '0': 31}, {'category': 'multi_material_assembly', 'decision': 'RouteDecision.MODE_A', '0': 8}, {'category': 'multi_material_assembly', 'decision': 'RouteDecision.REJECT_REPAIR', '0': 37}, {'category': 'thin_elongated_tool', 'decision': 'RouteDecision.MODE_A', '0': 9}, {'category': 'thin_elongated_tool', 'decision': 'RouteDecision.REJECT_REPAIR', '0': 36}], 'primary_H3': {'com_pct_L: router < Always-Mode-A': {'p_value': 1.0, 'n_pairs': 45, 'n_nonzero': 0, 'holm_p': 1.0}, 'com_pct_L: router < Always-Mode-B1': {'p_value': 0.8324858523515104, 'n_pairs': 45, 'n_nonzero': 45, 'holm_p': 1.0}, 'torque_nm: router < Always-Mode-A': {'p_value': 1.0, 'n_pairs': 45, 'n_nonzero': 0, 'holm_p': 1.0}, 'torque_nm: router < Always-Mode-B1': {'p_value': 0.2438490009313341, 'n_pairs': 45, 'n_nonzero': 45, 'holm_p': 0.9753960037253364}}, 'b1_vs_a_two_sided': {'com_pct_L': 0.34071305469274193, 'torque_nm': 0.4876980018626682}, 'mean_all': {'com_pct_L': {'Always-Mode-A': 10.7576, 'Always-Mode-B1': 8.9417, 'CRC-PhysRoute': 10.7576, 'Oracle': 8.6331}, 'com_rg': {'Always-Mode-A': 0.4038, 'Always-Mode-B1': 0.3299, 'CRC-PhysRoute': 0.4038, 'Oracle': 0.316}, 'tip_mm': {'Always-Mode-A': -0.2434, 'Always-Mode-B1': -0.433, 'CRC-PhysRoute': -0.2434, 'Oracle': -0.458}, 'torque_nm': {'Always-Mode-A': 0.0454, 'Always-Mode-B1': 0.0213, 'CRC-PhysRoute': 0.0454, 'Oracle': 0.0204}}, 'mean_certified': {'com_pct_L': {'Always-Mode-A': 9.2776, 'Always-Mode-B1': 6.6584, 'CRC-PhysRoute': 9.2776, 'Oracle': 6.512}, 'torque_nm': {'Always-Mode-A': 0.0304, 'Always-Mode-B1': 0.01, 'CRC-PhysRoute': 0.0304, 'Oracle': 0.0089}}, 'by_category': {'hollow_shell': {'Always-Mode-A': 10.405, 'Always-Mode-B1': 10.333, 'CRC-PhysRoute': 10.405, 'Oracle': 10.082}, 'multi_material_assembly': {'Always-Mode-A': 14.821, 'Always-Mode-B1': 9.448, 'CRC-PhysRoute': 14.821, 'Oracle': 8.808}, 'thin_elongated_tool': {'Always-Mode-A': 7.047, 'Always-Mode-B1': 7.044, 'CRC-PhysRoute': 7.047, 'Oracle': 7.009}}, 'by_paradigm': {'2DGS-Closed': {'Always-Mode-A': 17.149, 'Always-Mode-B1': 16.035, 'CRC-PhysRoute': 17.149, 'Oracle': 15.803}, 'NeuS-facto': {'Always-Mode-A': 7.337, 'Always-Mode-B1': 5.131, 'CRC-PhysRoute': 7.337, 'Oracle': 4.794}, 'VH-v4': {'Always-Mode-A': 7.787, 'Always-Mode-B1': 5.66, 'CRC-PhysRoute': 7.787, 'Oracle': 5.302}}, 'b1_better_objects_by_category': {'hollow_shell': '3/15', 'multi_material_assembly': '11/15', 'thin_elongated_tool': '8/15'}, 'median_u_geom': 0.28656428618766344, 'median_delta_b1': 0.002256925048568665}
+TOTAL DIFF 12

@@ -1,0 +1,5 @@
+"""uiu, development: raw quality of weight answers.  python cmpw.py <run>[,<run>...] ...   (runs joined by + are averaged)"""
+import json,os,sys,numpy as np
+ME=json.load(open("weigh_meta.json"))["xden"];FO=json.load(open(__import__("glob").glob("prism_ref/PRISM-*")[0]+"/configs/splits/object_folds.json"))["folds"]["xden"];S=[a.split("+") for a in sys.argv[1:]];al=sorted({r for s in S for r in s});ids=[i for i in FO if FO[i]<3 and all(os.path.exists(f"weigh/xden/{r}/{i}.npz") for r in al)]
+m=np.array([np.log(json.load(open(f"root/processed/xden/{i}/labels.json"))["mass_kg"]*1000) for i in ids]);v=np.array([np.log(ME[i][3]) for i in ids]);y=m-v;A={r:np.array([np.log(np.nan_to_num(np.load(f"weigh/xden/{r}/{i}.npz")["g"][0],nan=1.).clip(.2,1e5)) for i in ids])-v for r in al};print(len(ids),"objects")
+for s in S: a=np.mean([A[r] for r in s],0);d=y-a;c=np.polyfit(a,y,1);print("%-40s raw %.3f one factor %.3f linear %.3f corr %.3f"%("+".join(s),abs(d).mean(),abs(d-np.median(d)).mean(),abs(y-np.polyval(c,a)).mean(),np.corrcoef(a,y)[0,1]))

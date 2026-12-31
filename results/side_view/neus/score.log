@@ -1,0 +1,81 @@
+{'C45': 45, 'L4': 45} {'COMPLETED': 90} {'Tesla T4': 78, 'NVIDIA H200-1-18C MIG 1g.18gb': 12}
+max |raw - stored| 4.971691881627827e-06 watertight {'C45': 45, 'L4': 45}
+             n  both  both_raw    loss     vol       d     com
+arm                                                           
+C45         45    17         1  0.7639  2.4061  0.3914  4.6700
+L4          45    19         6  0.7288  1.2521  0.3613  5.1582
+silhouette  45    17         1  0.7655  2.2290  0.4070  4.7139
+true box    45    18        15  0.6878  1.1453  0.4369  5.1766
+                   n  both  both_raw    loss     vol       d      com
+arm        cat                                                       
+C45        multi  15     1         1  0.9578  1.1378  0.5609  14.4228
+           shell  15     3         0  0.9087  4.8949  0.6309   6.8448
+           tool   15    13         0  0.4253  1.7877  0.0735   0.4621
+L4         multi  15     1         1  0.9593  1.0686  0.5858  14.3796
+           shell  15     3         0  0.9182  5.0099  0.6287   7.1176
+           tool   15    15         5  0.3089  1.1248  0.0544   0.4615
+silhouette multi  15     1         1  0.9540  1.1811  0.5232  14.2864
+           shell  15     2         0  0.9317  4.7631  0.6200   6.6994
+           tool   15    14         0  0.4106  2.0811  0.0659   0.6248
+true box   multi  15     1         1  0.9570  1.1045  0.5569  13.9682
+           shell  15     2         0  0.9267  4.9578  0.6454   7.3724
+           tool   15    15        14  0.1797  1.0487  0.0339   0.5797
+{
+"loss_tests": {
+"L4<silhouette": {
+"n": 45,
+"better": 13,
+"worse": 6,
+"p": 0.06824885528443639
+},
+"L4<C45": {
+"n": 45,
+"better": 9,
+"worse": 10,
+"p": 0.23442259821663924
+},
+"L4<true box": {
+"n": 45,
+"better": 4,
+"worse": 15,
+"p": 0.9955483074420594
+}
+},
+"volume_tests": {
+"L4<silhouette": {
+"n": 45,
+"better": 39,
+"worse": 6,
+"p": 1.5440576817127294e-08
+},
+"L4<C45": {
+"n": 45,
+"better": 40,
+"worse": 5,
+"p": 6.849376177342492e-09
+},
+"L4<true box": {
+"n": 45,
+"better": 13,
+"worse": 32,
+"p": 0.9991676442034532
+}
+},
+"passes_changed_vs_silhouette": {
+"L4": {
+"gained": [
+"tb_shell_06_steel_mixing_bowl",
+"tb_tool_07_abs_spatula"
+],
+"lost": []
+},
+"C45": {
+"gained": [
+"tb_shell_06_steel_mixing_bowl"
+],
+"lost": [
+"tb_tool_01_steel_ruler"
+]
+}
+}
+}

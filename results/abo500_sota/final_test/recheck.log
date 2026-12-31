@@ -1,0 +1,11 @@
+hash 586a3d61f16c16a6
+scenes = official test list: True 0 overlap; labels found directly: 19
+primary [2.6202, 0.2704, 0.3342, 0.7973]
+plain [2.7134, 0.2944, 0.3517, 0.7766]
+dimmix_s90 [2.825, 0.2929, 0.3847, 0.7881]
+tuned_only [3.3377, 0.3875, 0.5566, 0.7265]
+test label range 0.0907184 77.11064 median 6.123492
+primary - plain -0.0241 [-0.0514  0.0042] one-sided p 0.0075
+primary - dimmix_s90 -0.0226 [-0.046  -0.0006] one-sided p 0.1079
+primary - gb_GE -0.1085 [-0.1787 -0.0397] one-sided p 0.0009
+largest errors: [('B012S0S20Y_ATVPDKIKX0DER', 1.47, 6.32), ('B075X1TB14_ATVPDKIKX0DER', 4.08, 0.97), ('B07F3T4RSD_A13V1IB3VIYZZH', 0.37, 1.49), ('B01LR5RBZ8_ATVPDKIKX0DER', 1.81, 6.12), ('B01E3R7GWA_ATVPDKIKX0DER', 2.83, 0.89), ('B07TYYNGQ1_ATVPDKIKX0DER', 0.84, 2.5)]

@@ -1,0 +1,131 @@
+{
+ "PRIMARY VH-v4": {
+  "ade_kg": [
+   32.6811,
+   26.5763,
+   38.9847
+  ],
+  "alde": [
+   1.3876,
+   1.2152,
+   1.5691
+  ],
+  "ape": [
+   6.0356,
+   3.7799,
+   8.8088
+  ],
+  "mnre": [
+   0.334,
+   0.2913,
+   0.3776
+  ],
+  "n": 100,
+  "median_pred_over_true": 5.336813247107338
+ },
+ "2DGS-Closed": {
+  "ade_kg": [
+   38.8999,
+   32.3496,
+   45.5683
+  ],
+  "alde": [
+   1.5822,
+   1.3671,
+   1.815
+  ],
+  "ape": [
+   10.4327,
+   6.5772,
+   14.9704
+  ],
+  "mnre": [
+   0.322,
+   0.2744,
+   0.371
+  ],
+  "n": 100,
+  "median_pred_over_true": 6.523854336623108
+ },
+ "VH-v4 on 2DGS scenes": {
+  "ade_kg": [
+   32.6811,
+   26.5763,
+   38.9847
+  ],
+  "alde": [
+   1.3876,
+   1.2152,
+   1.5691
+  ],
+  "ape": [
+   6.0356,
+   3.7799,
+   8.8088
+  ],
+  "mnre": [
+   0.334,
+   0.2913,
+   0.3776
+  ],
+  "n": 100,
+  "median_pred_over_true": 5.336813247107338
+ },
+ "constant train median": {
+  "ade_kg": [
+   12.527,
+   9.7514,
+   15.5587
+  ],
+  "alde": [
+   1.4736,
+   1.2831,
+   1.6698
+  ],
+  "ape": [
+   5.9136,
+   3.385,
+   8.8511
+  ],
+  "mnre": [
+   0.3309,
+   0.2835,
+   0.3808
+  ],
+  "n": 100,
+  "median_pred_over_true": 1.0638705450733752,
+  "kg": 6.320804519999999
+ },
+ "problems": {},
+ "RQ4 Track B": {
+  "n_objects": 45,
+  "equivalence_thresh": 0.5,
+  "alpha": 0.05,
+  "spearman_rho_com": -0.0015810276679841895,
+  "spearman_abs_rho_com": 0.0015810276679841895,
+  "spearman_p_com": 0.9917760284198152,
+  "com_abs_rho_upper_bound": 0.25707949547386366,
+  "com_rho_ci_low": -0.3036604669568659,
+  "com_rho_ci_high": 0.29450622688656614,
+  "com_p_equiv": 0.0004999500049995,
+  "sc4_com_passed": true,
+  "spearman_rho_spd3": 0.8412384716732542,
+  "spearman_abs_rho_spd3": 0.8412384716732542,
+  "spearman_p_spd3": 4.674639455691608e-13,
+  "spd3_abs_rho_upper_bound": 0.8987872946336116,
+  "spd3_rho_ci_low": 0.7206751306757782,
+  "spd3_rho_ci_high": 0.9085160585724755,
+  "spd3_p_equiv": 1.0,
+  "sc4_spd3_passed": false,
+  "sc4_joint_passed": false,
+  "low_mass_ape_threshold_pct": 15.0,
+  "high_com_error_threshold": 5.0,
+  "high_spd3_error_threshold": 0.25,
+  "n_low_mass_ape": 1,
+  "n_decoupled_com_failures": 0,
+  "n_decoupled_spd3_failures": 1,
+  "decoupled_com_failure_rate": 0.0,
+  "decoupled_spd3_failure_rate": 1.0,
+  "nan_spd": 0
+ }
+}

@@ -1,0 +1,21 @@
+target_id,object,lens,verdict,unique_photos_used,ref_photo,ref_elevation_deg,production_match_iou,solidity_sim,aspect_ratio_err,edge_f1,rejection_reasons,vertices,faces,watertight,runtime_s
+cup_1x,cup,1x,ACCEPTED,27,cup_normal_0_60_1x.JPG,0,0.9112,0.9967,0.1126,0.9171,PASSED_ALL_4_VISUAL_GATES,278046,556316,True,36.73
+cup_2x,cup,2x,REJECTED,98,cup_normal_15_140_2x.JPG,15,0.9035,0.9997,0.0479,0.6107,EdgeF1 0.61<0.65,58948,117892,True,15.84
+highlighter_1x,highlighter,1x,ACCEPTED,12,highlighter_inverted_90_60_1x.jpg,90,0.9218,0.9965,0.0189,1.0,PASSED_ALL_4_VISUAL_GATES,102878,205752,True,12.63
+highlighter_2x,highlighter,2x,ACCEPTED,25,highlighter_normal_90_0_2x.JPG,90,0.8835,0.9693,0.0442,0.8774,PASSED_ALL_4_VISUAL_GATES,90014,180032,True,11.5
+stapler_1x,stapler,1x,ACCEPTED,12,stapler_normal_90_180_1x.jpg,90,0.9759,0.9875,0.0262,1.0,PASSED_ALL_4_VISUAL_GATES,83330,166656,True,9.95
+stapler_2x,stapler,2x,ACCEPTED,18,stapler_normal_90_120_2x.jpg,90,0.9534,0.9894,0.0044,1.0,PASSED_ALL_4_VISUAL_GATES,112140,224276,True,12.82
+pen_1x,pen,1x,ACCEPTED,15,pen_normal_90_300_1x.JPG,90,0.9363,0.9899,0.0552,1.0,PASSED_ALL_4_VISUAL_GATES,54140,108276,True,8.0
+pen_2x,pen,2x,REJECTED,126,pen_inverted_75_20_2x.JPG,75,0.6108,0.5463,0.6129,0.2977,IoU 0.61<0.72; ShapeSim 0.55<0.85; AR_Err 0.61>0.22; EdgeF1 0.30<0.65,39866,79728,True,16.6
+scissor_1x,scissor,1x,ACCEPTED,12,scissor_normal_90_120_1x.JPG,90,0.8017,0.9745,0.0763,0.9528,PASSED_ALL_4_VISUAL_GATES,65180,130388,True,9.0
+scissor_2x,scissor,2x,ACCEPTED,24,scissor_normal_90_180_2x.JPG,90,0.8103,0.9742,0.0497,0.8001,PASSED_ALL_4_VISUAL_GATES,92064,184160,True,11.95
+brush_1x,brush,1x,REJECTED,15,brush_normal_90_300_1x.jpg,90,0.6046,0.9407,0.0294,0.5964,IoU 0.60<0.72; EdgeF1 0.60<0.65,79340,158676,True,10.32
+brush_2x,brush,2x,ACCEPTED,15,brush_normal_90_0_2x.jpg,90,0.7981,0.9579,0.1515,0.7476,PASSED_ALL_4_VISUAL_GATES,48596,97196,True,6.51
+clip_1x,clip,1x,ACCEPTED,15,clip_normal_90_0_1x.jpg,90,0.9175,0.9713,0.0035,0.9764,PASSED_ALL_4_VISUAL_GATES,146990,293988,True,17.0
+clip_2x,clip,2x,ACCEPTED,15,clip_normal_90_120_2x.jpg,90,0.8747,0.9256,0.1007,0.8822,PASSED_ALL_4_VISUAL_GATES,130982,261976,True,14.86
+gripper_1x,gripper,1x,ACCEPTED,15,gripper_normal_90_120_1x.jpg,90,0.8275,0.9442,0.0164,0.8463,PASSED_ALL_4_VISUAL_GATES,141340,282680,True,16.3
+gripper_2x,gripper,2x,REJECTED,14,gripper_normal_90_180_2x.jpg,90,0.7243,0.9592,0.0253,0.3793,EdgeF1 0.38<0.65,142372,284748,True,15.69
+spoon_1x,spoon,1x,ACCEPTED,14,spoon_normal_90_120_1x.jpg,90,0.817,0.9927,0.1569,0.9988,PASSED_ALL_4_VISUAL_GATES,59164,118324,True,8.44
+spoon_2x,spoon,2x,ACCEPTED,12,spoon_normal_90_240_2x.jpg,90,0.8431,0.9824,0.1596,0.8148,PASSED_ALL_4_VISUAL_GATES,37826,75648,True,5.43
+tester_1x,tester,1x,ACCEPTED,16,tester_normal_90_120_1x.jpg,90,0.8451,0.9974,0.1568,0.9706,PASSED_ALL_4_VISUAL_GATES,48222,96440,True,7.32
+tester_2x,tester,2x,ACCEPTED,15,tester_normal_90_0_2x.jpg,90,0.8756,0.9998,0.1049,0.8253,PASSED_ALL_4_VISUAL_GATES,53114,106224,True,6.99

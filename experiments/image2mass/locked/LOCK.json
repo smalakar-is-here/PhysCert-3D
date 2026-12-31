@@ -1,0 +1,18 @@
+{
+ "time": "2026-12-26T01:17:53+0600",
+ "spec": {
+  "runs": [
+   "p3_0",
+   "p3_1"
+  ],
+  "top": 1
+ },
+ "pred": "18a4d48a3378de5e45837bca0fed365e6d2e636dbdd475e271cff55907fa1c73",
+ "code": {
+  "l1_i2m.py": "e4ac18f391f5b7a219d81c81eaa9cdec1a689b92c5e96b605dc5310338812a46",
+  "mass2.py": "40eebb5e096f331bd37c1a790838b7b096f407559083e789bbc2d4fd375fbffd",
+  "../i2m/l0_dimmix.py": "537d030a4b72c451996a575e560492f9251c89da4341c0c1810ada829a91a08a"
+ },
+ "n_train": 2500,
+ "n_photos": 423
+}

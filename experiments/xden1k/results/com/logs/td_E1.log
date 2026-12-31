@@ -1,0 +1,8 @@
+PRISM trees                                          com 2.277 inertia 0.0786 l1 0.3008 | off>5: 5.99 2-5: 3.12 <2: 1.00 | folds 2.350 2.432 2.051
+mix tree:e1                                          com 2.305 inertia 0.0895 l1 0.3481 | off>5: 6.01 2-5: 3.18 <2: 1.02 | folds 2.358 2.493 2.065
+  centre 0.5 inertia 0.0                             com 2.231 inertia 0.0898 l1 0.3496 | off>5: 5.73 2-5: 3.06 <2: 1.02 | folds 2.257 2.430 2.008
+     against PRISM trees: com -0.0458 p=0.2039 inertia +0.01117 p=0.0000
+  centre 0.6 inertia 0.3                             com 2.226 inertia 0.0873 l1 0.3486 | off>5: 5.68 2-5: 3.04 <2: 1.03 | folds 2.243 2.424 2.011
+     against PRISM trees: com -0.0509 p=0.1905 inertia +0.00873 p=0.0000
+  centre 0.6 inertia 0.5                             com 2.226 inertia 0.0867 l1 0.3492 | off>5: 5.68 2-5: 3.04 <2: 1.03 | folds 2.243 2.424 2.011
+     against PRISM trees: com -0.0510 p=0.1902 inertia +0.00809 p=0.0001

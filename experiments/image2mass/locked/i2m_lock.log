@@ -1,0 +1,3 @@
+ours [('answer+DimMix', 0.429), ('answer+DimMix+words', 0.431), ('answer+DimMix+image+words', 0.435), ('answer+DimMix+image', 0.435), ('answer+image+words', 0.522), ('answer+words', 0.554), ('answer', 0.56)]
+no_vlm [('DimMix', 0.439), ('DimMix+image', 0.446)]
+LOCK a945cf9d8f0de5b506358294ad1a9c48f1ddab43280b16ae9d1a9fc55366d5fd

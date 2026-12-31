@@ -1,0 +1,7 @@
+base5=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048
+geom+desc=geom+desc@1*2048
+geom+d28=geom+d28@1*2048
+geom+cells+d28=geom+cells+d28@1*2048
+base5+gd=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,geom+desc@1*2048
+base5+S=hid@1.5*2048,vol@1.5*2048,geom@1.5*2048,lift@1.5*2048,geom+hid@1.5*2048,geom+d28@1*2048,geom+cells+d28@1*2048
+S only=geom+d28@1*2048,geom+cells+d28@1*2048,geom+d28@0.6*2048
