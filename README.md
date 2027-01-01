@@ -1,8 +1,23 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smalakar-is-here/smalakar-is-here/main/assets/repo-PhysCert-3D-dark.svg"><img alt="PhysCert-3D: Auditing mass properties estimated from multi-view 3D reconstruction" src="https://raw.githubusercontent.com/smalakar-is-here/smalakar-is-here/main/assets/repo-PhysCert-3D-light.svg" width="100%"></picture>
+
+[Research profile](https://github.com/smalakar-is-here) &emsp; [Website](https://smalakar-is-here.github.io/)
+
+</div>
+
 # PhysCert-3D
 
 Code and results for the paper **PhysCert-3D: Auditing Center-of-Mass and Inertia Estimates from Multi-View 3D Reconstruction** by Swagotam Malakar and Md. Suzauddola, Department of Computer Science and Engineering, United International University, Dhaka, Bangladesh.
 
 The paper asks how far images alone can certify the mass properties of a reconstructed mesh. It reconstructs 45 CAD objects with four methods (539 meshes), certifies each mesh by conformal risk control (`CRC-PhysRoute`), and introduces `DimMix`, a mixture of a solid, a shell and a frame mass law.
+
+| At a glance | |
+|:--|:--|
+| **Question** | How far can images alone certify the mass properties of a reconstructed mesh? |
+| **Evidence** | 539 meshes of 45 CAD objects, from four reconstruction methods |
+| **Check it** | `python scripts/check_paper_numbers.py` |
+| **Status** | Manuscript prepared for submission |
 
 ## Check the numbers
 
